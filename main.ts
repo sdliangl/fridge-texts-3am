@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = "It's 3 a.m. You've opened me four times. The cheese feels chosen, the milk feels judged, and I'm just the light you keep waking.";
+const entry = "3 a.m. Fourth visit. The cheese feels chosen, the milk feels judged, the leftovers have given up — and I'm just the light you keep waking.";
 
 const cap = 160;
 if (entry.length === 0 || entry.length > cap) {
