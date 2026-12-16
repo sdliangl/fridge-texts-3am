@@ -8,3 +8,6 @@ writes the entry to `entry.txt` in the output directory.
 [![make.fun](https://make.fun/badge.svg)](https://make.fun)
 [![entered on make.fun](https://make.fun/badge-entry.svg)](https://make.fun)
 [![make.fun bounties](https://make.fun/badge-bounties.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/sdliangl/fridge-texts-3am/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/sdliangl/fridge-texts-3am/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
